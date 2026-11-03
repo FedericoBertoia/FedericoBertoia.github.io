@@ -13,9 +13,9 @@ title: "Research"
 :::
 
 ::: paper
-[Working paper]{.kind}
+[Preprint]{.kind}
 
-**The toll of an early bell? School start time and adolescent sleep quality in Flanders, Belgium**
+**The toll of an early bell? School start time and adolescent sleep quality in Flanders, Belgium** [[medRxiv]](https://www.medrxiv.org/content/10.64898/2026.10.27.26366618.abstract)
 
 [with Ann Vandendriessche, Louise Poppe, Thijs Galmart, Margaux Rigole, Stijn Vansteelandt and Maxim Dierckens]{.authors}
 :::

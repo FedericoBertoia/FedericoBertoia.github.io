@@ -20,6 +20,7 @@ about:
       text: LinkedIn
       href: https://www.linkedin.com/in/federicobertoia/
     - text: "{{< iconify fa6-brands:google-scholar >}} Google Scholar"
+      href: https://scholar.google.com/citations?user=mVI7ctQAAAAJ&hl=en
 ---
 
 ::: lead-text
