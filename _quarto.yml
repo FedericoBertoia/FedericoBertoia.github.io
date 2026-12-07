@@ -1,9 +1,16 @@
 project:
   type: website
   output-dir: docs
+  # Pages serves the repo root, so copy the rendered site from docs/ to / after each render
+  post-render: _sync-root.ts
 
 website:
   title: Federico Bertoia
+  site-url: https://federicobertoia.github.io
+  description: "Federico Bertoia, PhD student in Statistics at Ghent University working on causal inference and debiased machine learning."
+  image: mypic.jpeg
+  open-graph: true
+  twitter-card: true
   navbar:
     search: true
     left:
@@ -13,7 +20,7 @@ website:
         file: research.qmd
       - text: Curriculum Vitae
         file: cv.qmd
-  page-footer: "&#169; Federico Bertoia, 2026"
+  page-footer: '&#169; Federico Bertoia, <span class="current-year">2026</span>'
 
 
 format:
@@ -22,6 +29,7 @@ format:
       light: [cosmo, theme-light.scss]
       dark: [cosmo, theme-light.scss, theme-dark.scss]
     css: styles.css
+    include-after-body: _footer-year.html
     toc: false
     page-layout: article
 

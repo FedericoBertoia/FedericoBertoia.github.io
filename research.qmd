@@ -58,7 +58,7 @@ title: "Research"
 [Spring 2025, 2026]{.entry-date}
 
 ::: entry-body
-**[Causal Machine Learning](https://studiekiezer.ugent.be/2025/studiefiche/en/C004413)**\
+**Teaching Assistant, [Causal Machine Learning](https://studiekiezer.ugent.be/2025/studiefiche/en/C004413)**\
 M.Sc in Statistical Data Analysis, Ghent University
 :::
 :::

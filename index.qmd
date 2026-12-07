@@ -5,6 +5,12 @@ subtitle: |
       | Department of Mathematics, Computer Science and Statistics
       | Ghent University
 image: mypic.jpeg
+open-graph:
+  description: "Federico Bertoia, PhD student in Statistics at Ghent University working on causal inference and debiased machine learning."
+include-in-header:
+  text: <meta name="description" content="Federico Bertoia, PhD student in Statistics at Ghent University working on causal inference and debiased machine learning.">
+twitter-card:
+  description: "Federico Bertoia, PhD student in Statistics at Ghent University working on causal inference and debiased machine learning."
 about:
   template: trestles
   image-shape: round
@@ -24,7 +30,7 @@ about:
 ---
 
 ::: lead-text
-I am a second-year PhD student in Statistics at [Ghent University](https://www.ugent.be/en) under the supervision of Prof. Dr. [Stijn Vansteelandt](https://users.ugent.be/~svsteela/). My research lies at the intersection of **causal inference** and **debiased machine learning**. If you want to get in touch, please don't hesitate to contact me.
+I am a third-year PhD student in Statistics at [Ghent University](https://www.ugent.be/en) under the supervision of Prof. Dr. [Stijn Vansteelandt](https://users.ugent.be/~svsteela/). My research lies at the intersection of **causal inference** and **debiased machine learning**. If you want to get in touch, please don't hesitate to contact me.
 :::
 
 ## Education

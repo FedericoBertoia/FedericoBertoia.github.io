@@ -110,3 +110,17 @@ main a:hover { text-decoration: underline; }
   }
   .entry-date { white-space: normal; }
 }
+
+/* --- CV page: embedded PDF on desktop, download link on mobile --- */
+.cv-frame {
+  width: 100%;
+  height: 80vh;
+  min-height: 600px;
+  border: 1px solid #ccc;
+}
+@media (max-width: 768px) {
+  .desktop-only { display: none; }
+}
+@media (min-width: 769px) {
+  .mobile-only { display: none; }
+}
